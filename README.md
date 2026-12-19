@@ -7,3 +7,9 @@ Application Spring Boot + Thymeleaf + Spring Data JPA (`Auteur`, `Livre`, `Empru
 ./mvnw spring-boot:run
 ```
 - Interface Web : `http://localhost:8080/` (`/livres`, `/auteurs`, `/emprunts`)
+
+## Capture d'écran d'exécution
+
+Commande exécutée : `.\mvnw.cmd test`
+
+![Capture d'exécution - mini-projet-thymeleaf-jakarta](screenshots/execution.png)
